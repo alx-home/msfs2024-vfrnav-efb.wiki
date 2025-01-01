@@ -28,6 +28,7 @@ For buying me a coffee in order to fullfill my energie gauge :
 
 ## Getting Started / Pour bien démarrer
 
+### For openning the App / Pour ouvrir l'Application
 - Unzip msfs2024-vfrnav.zip into your community folder / Désarchivez l'archive msfs2024-vfrnav.zip dans votre dossier community
 - Start MSFS / Démarrez MSFS
 - Open the EFB / Ouvrez l'EFB
