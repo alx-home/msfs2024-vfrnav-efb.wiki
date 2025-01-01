@@ -28,7 +28,21 @@ For buying me a coffee in order to fullfill my energie gauge :
 
 ## Getting Started / Pour bien démarrer
 
-@todo
+- Unzip msfs2024-vfrnav.zip into your community folder / Désarchivez l'archive msfs2024-vfrnav.zip dans votre dossier community
+- Start MSFS / Démarrez MSFS
+- Open the EFB / Ouvrez l'EFB
+- ![image](https://github.com/user-attachments/assets/a234b5a6-8a97-4ddd-96d9-09b83609ad50) Go to the EFB app page / Allez dans la page App de l'EFB
+- ![image](https://github.com/user-attachments/assets/dd30b678-2f5c-43f5-aa68-edf497dbb891) Click on "Vfr Nav" / Cliquez sur "Vfr Nav"
+ 
+<br>
+
+### If you want to acces the app from the bottom of the EFB / Si vous désirez accéder à cette app depuis le bas de l'EFB 
+![image](https://github.com/user-attachments/assets/5200f8fa-59e7-4516-b758-8556fc3ac6d3)
+- ![image](https://github.com/user-attachments/assets/b1e5a572-83f9-4e95-9e96-f8f9301baefb) Go to the EFB settings page / Allez dans la page de configurations de l'EFB
+- Go to the bottom of the page / Allez en bas de la page
+- ![image](https://github.com/user-attachments/assets/74f2c06d-025e-40b7-adc9-b755d9e6f5cf) Click on add favorite/ Cliquez sur ajouter une Ajouter un favori
+- ![image](https://github.com/user-attachments/assets/d5f8f6ab-44dd-47a2-8b5b-983f8a8e8df0) Select Vfr Nav / Selectionnez Vfr Nav
+
 <br>
 <br> 
 
