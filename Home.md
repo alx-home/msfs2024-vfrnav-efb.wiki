@@ -66,8 +66,8 @@ ___
 ![image](https://github.com/user-attachments/assets/8a3e5984-7a8d-48c2-969b-b0a3841caa67)
 
 - You can change map layers by going to ![image](https://github.com/user-attachments/assets/ec80aab7-f2e9-4a85-b909-0ad828bfa970) Or by grabbing the menu handle on the right of the EFB ![image](https://github.com/user-attachments/assets/871998a7-f53d-49c9-b39e-cd34f49f9f4e).
-- ![image](https://github.com/user-attachments/assets/0f938413-a10a-46c1-ba62-b78b6cc80c7f) You can order the layers on the map by dragging theirs icons on that menu 
-- Layers can be displayed/hidded on the map by simply clicking on theirs corresponding icon (the right border of the icon is blue when displayed / grey otherwise).
+- ![image](https://github.com/user-attachments/assets/0f938413-a10a-46c1-ba62-b78b6cc80c7f) You can order the layers on the map by dragging their icons on that menu 
+- Layers can be displayed/hidded on the map by simply clicking on their corresponding icons (the right border of the icon is blue when displayed / grey otherwise).
 
 <br> 
 
@@ -80,7 +80,7 @@ ___
 - To remove a path, hover its corresponding label on the right menu and click on the trash ![image](https://github.com/user-attachments/assets/dc6daa3c-7ee0-4cf6-bea6-27fdd8cffe84).
 - To rename a path, hover its corresponding label on the right menu and click on the edit icon ![image](https://github.com/user-attachments/assets/02802837-918d-42ba-b99f-1b9a89dd0667).
 - Navigation path can be reordered in the same manear as layers (as described on the previous section).
-- You can hide navigation paths on the map by clicking on theirs corresponding label in this menu.
+- You can hide navigation paths on the map by clicking on their corresponding label in this menu.
 Navigation time is estimated from the aircraft speed defined in the settings menu ![image](https://github.com/user-attachments/assets/71dddad6-2b63-45f6-a6dc-4238514b071a) <br>
 ![image](https://github.com/user-attachments/assets/685ec940-f729-4e5b-9df5-5c6439e00b63)
 
