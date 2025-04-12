@@ -1,5 +1,7 @@
 [<img src="https://liberapay.com/assets/widgets/donate.svg">](https://liberapay.com/alex-home/donate) \
-[<img src="https://img.shields.io/liberapay/goal/alex-home.svg?logo=liberapay">](https://liberapay.com/alex-home/donate) 
+[<img src="https://img.shields.io/liberapay/goal/alex-home.svg?logo=liberapay">](https://liberapay.com/alex-home/donate) \
+[<img src="https://liberapay.com/assets/widgets/donate.svg">](https://liberapay.com/alex-home/donate) 
+
 # <p align="center">VFR tools for Flight Simulator 2024 EFB / Outils de VFR pour Microsoft Flight Simulator 2024</p>
 <br>
 <br> 
@@ -27,7 +29,7 @@ Pour me payer un petit caffé afin de me redonner de l'énergie : \
 For buying me a coffee in order to fullfill my energie gauge :
 
 [<img src="https://liberapay.com/assets/widgets/donate.svg">](https://liberapay.com/alex-home/donate) \
-[<img src="https://img.shields.io/liberapay/goal/alex-home.svg?logo=liberapay">](https://liberapay.com/alex-home/donate) 
+[<img src="https://img.shields.io/liberapay/goal/alex-home.svg?logo=liberapay">](https://liberapay.com/alex-home/donate) \
 
 
 
